@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Pronisha 👋
 
-<!--
-**pronisha-panta07/pronisha-panta07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **product-minded technologist** passionate about AI, product strategy, and building solutions that solve real-world problems.
 
-Here are some ideas to get you started:
+With a background in program management and enterprise technology, I enjoy working at the intersection of technology, business, and people. I'm interested in understanding problems, exploring solutions, using data to guide decisions, and turning ideas into meaningful products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently exploring and building my skills in **Product Management, AI, and technical product development** through hands-on projects and continuous learning.
+
+## 🚀 About Me
+
+- 💼 Background in program management and enterprise technology
+- 🤖 Passionate about AI, emerging technologies, and intelligent applications
+- 💡 Interested in transforming ideas and complex problems into practical solutions
+- 📊 Data-driven and interested in product analytics, experimentation, and measuring impact
+- 🤝 Experienced in cross-functional collaboration across technical and business teams
+- 🎯 Working toward the intersection of product strategy, technology, and innovation
+
+## 🧠 Areas of Interest
+
+- Product Management & Product Strategy
+- Artificial Intelligence & Generative AI
+- AI-Powered Applications
+- Product Discovery & User Experience
+- Data Analytics & Experimentation
+- Technical Product Development
+- SaaS & Emerging Technologies
+
+## 🛠️ Currently Learning
+
+- Product Discovery & Prioritization
+- Product Requirements & User Stories
+- SQL & Data Analytics
+- APIs & Integrations
+- System Design & Architecture
+- AI Application Development
+
+## 📂 Projects
+
+This GitHub is a space for me to explore ideas, learn new technologies, and build projects focused on product thinking and problem-solving.
+
+- **Product Case Studies** – Exploring real-world problems, potential solutions, product requirements, prioritization, and success metrics.
+- **AI Experiments** – Building and experimenting with AI-powered concepts and applications.
+- **Data & Analytics** – Exploring data, uncovering insights, and using analytics to support better decisions.
+- **Technical Projects** – Learning how applications, APIs, and systems work together through hands-on projects.
+
+More projects coming soon 🚧
+
+## 📫 Connect With Me
+
+- 📧 Email: [pronishap@gmail.com](mailto:pronishap@gmail.com)
+- 💼 LinkedIn: [Connect with me!](https://www.linkedin.com/in/pronisha-panta/)
+
+---
+
+*Curious by nature. Product-minded. Always learning and building.* 🚀
