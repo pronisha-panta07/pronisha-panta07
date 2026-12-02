@@ -25,6 +25,11 @@ I'm currently exploring and building my skills in **Product Management, AI, and 
 - Technical Product Development
 - SaaS & Emerging Technologies
 
+## 💻 Tech & Tools
+
+- **Working With:** SQL, Power BI, Git, GitHub
+- **Currently Learning:** Python, APIs, JavaScript, AI application development, and system design
+
 ## 🛠️ Currently Learning
 
 - Product Discovery & Prioritization
